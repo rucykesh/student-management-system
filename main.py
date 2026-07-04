@@ -13,14 +13,14 @@ try:
 except FileNotFoundError:
         print("no files stored yet")
 while True:
-    print("========== Student Management ==========")
+    print("========== Student Management =========")
     print("1. Create Student")
     print("2. Search Student")
     print("3. Update Student")
     print("4. Delete Student")
     print("5. Show All Students")
     print("6.  Exit")
-    print("========================================")
+    print("=======================================")
     while True:
         try:
             ch=int(input("Enter choice :"))
